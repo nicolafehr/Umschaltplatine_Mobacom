@@ -1,0 +1,56 @@
+POWER pin-level connectivity (syntactic custom parser; not ERC)
+J14: 1=J14_IN_A, 2=AC_B
+F1: 1=J14_IN_A, 2=AC_A
+D13: 1=RAW_DC, 2=AC_A
+D26: 1=RAW_DC, 2=AC_B
+D27: 1=AC_A, 2=GND
+D28: 1=AC_B, 2=GND
+C6: 1=RAW_DC, 2=GND
+C2: 1=RAW_DC, 2=GND
+C3: 1=RAW_DC, 2=GND
+IC1: 14=RAW_DC, 10=RAW_DC, 1=RAW_DC, 16=BB_VCC, 8=BB_RT, 4=GND, 5=GND, 17=GND, 13=BB_BST1, 15=BB_SW1, 2=BB_SW2, 12=BB_BST2, 3=5V_REG, 6=BB_VC, 7=BB_FB, 11=BB_VCC, 9=BB_VCC
+L1: 1=BB_SW1, 2=BB_SW2
+C38: 1=BB_BST1, 2=BB_SW1
+C39: 1=BB_BST2, 2=BB_SW2
+C4: 1=BB_VCC, 2=GND
+C1: 1=5V_REG, 2=GND
+C40: 1=BB_COMP, 2=BB_FB
+C41: 1=5V_REG, 2=BB_FF
+R81: 1=BB_RT, 2=GND
+R82: 1=BB_VC, 2=BB_COMP
+R83: 1=5V_REG, 2=BB_FB
+R84: 1=BB_FB, 2=GND
+R85: 1=BB_FF, 2=BB_FB
+IC2: 1=RAW_DC, 2=GND, 3=3V3_REG
+C5: 1=3V3_REG, 2=GND
+R86: 1=RAW_DC, 2=GND
+ADC caps: {'C42': {'1': 'Gleisspannung_gemessen', '2': 'GND'}, 'C43': {'1': 'Gleisstrom_gemessen', '2': 'GND'}}
+Old track net segments: Counter({'0.8': 163, '0.2': 1})
+Track class nets:
+/Anschluss-Zentralen/Gleis_negative
+/Anschluss_Gleis/A1_neg
+/Anschluss_Gleis/A1_pos
+/Anschluss_Gleis/LGB_neg
+/Anschluss_Gleis/LGB_pos
+/Anschluss_Gleis/N_neg
+/Anschluss_Gleis/N_pos
+/measurements/Gleis_pos_in_1
+/measurements/Gleis_pos_in_2
+Net-(J10-Pin_1)
+Net-(J10-Pin_2)
+Net-(J11-Pin_1)
+Net-(J11-Pin_2)
+Net-(J12-Pin_1)
+Net-(J12-Pin_2)
+Net-(J13-Pin_1)
+Net-(J13-Pin_2)
+Net-(J2-Pin_1)
+Net-(J2-Pin_2)
+Net-(J3-Pin_1)
+Net-(J3-Pin_2)
+Net-(J4-Pin_1)
+Net-(J4-Pin_2)
+Net-(J8-Pin_1)
+Net-(J8-Pin_2)
+Net-(J9-Pin_1)
+Net-(J9-Pin_2)

@@ -1,0 +1,28 @@
+STEUERSCHALTUNG GLEIS – REVISION 2 (SCHALTPLANENTWURF)
+======================================================
+NICHT FERTIGEN: Das enthaltene PCB ist das unveränderte Original-Layout (209 Footprints, 1056 Segmente, 142 Vias). Es stimmt NICHT mit Rev2 überein. Keine Gerber ausgeben oder bestücken, bevor F8, Routing, ERC, DRC und Prüfung abgeschlossen sind.
+
+Öffnen: ZIP vollständig in einen separaten Ordner entpacken; Steuerschaltung_Gleis.kicad_pro mit KiCad 10 öffnen. Originalprojekt nicht überschreiben. Eigene Symbole und zwei Footprints sind aus den eingebetteten Daten rekonstruiert; bitte mit deinen Originalbibliotheken/Herstellerzeichnungen abgleichen. 3D-Modelle sind nicht enthalten.
+
+ÄNDERUNGEN
+- D14–D25: Anode an Vorwiderstand, Kathode an GND; R1,R2,R15,R45–R53 auf 330 Ohm.
+- DS1: SCL/SDA korrekt; RESET an GPIO3 mit R76 10k Pull-up; Anode Backlight über R75 100 Ohm an 5V, Kathode GND.
+- ESP32: GPIO0 Spannung, GPIO1 Strom, GPIO3 LCD-Reset, GPIO4 SDA, GPIO5 SCL, GPIO6 Taster INTB, GPIO7 Taster INTA, GPIO10 RELAY_ENABLE. GPIO2/8/9 frei. Relais- und Anzeigeninterrupts unbenutzt.
+- IC1/IC2 ZLDO1117QG50TA; IC3 ZLDO1117QG33TA. Keine thermische oder Versorgungstopologie-Freigabe.
+- Q1–Q12 AO3400A; K1–K24 G5Q-1A DC5. 
+- U9 74HC238D, SOIC-16, 3.3V: A0–A2 von U3 GPA0–2; E1/E2 LOW, E3 vom ESP32 GPIO10. R77–R80 je 10k nach GND, C37 100n. Y0–5 an bisherige sechs Eingangstreiber; Y6/7 unbenutzt. GPA3–5 frei. Ausgangsrelaismatrix (GPB) unverändert.
+- Measurements: IC4 TMCS1100A3QDRQ1 (200mV/A), IC4/U7/U8 und zugehörige Abblockung 3.3V; R67 1.65k, R73 1k: nominaler Nullpunkt 1.245V. +/-5 A ergeben ca. 0.245–2.245V. R70 4.7k, Gain 5.7, idealer Spannungsmessbereich 43.9V RMS bei 2.5V ADC. R72/R74 1k statt 0R; keine vollständige Überspannungsschutzschaltung.
+- Ungültige Netzklassennamen in Projekt und vier Schaltplanflags auf Gleis korrigiert.
+- Taster unverändert, U2 Adresse 0x22; U3 0x21; U4 0x24.
+
+FIRMWARE / VERRIEGELUNG
+GPIO10 als erstes LOW setzen. U3 initialisieren, GPB zunächst LOW. Auswahlcode GPA2:GPA1:GPA0: 000 AC, 001 DC, 010 LokProgrammer, 011 CS3, 100 Additional 1, 101 Additional 2; 110/111 unbenutzt. Vor jeder Änderung: GPIO10 LOW, Abfallzeit inklusive Freilaufdiode und Kontaktprellen mit Sicherheitsreserve abwarten (50ms nur Ausgangswert zum Verifizieren). Dann Auswahlcode schreiben und verifizieren, danach GPIO10 HIGH. Bei Fehler/Reset GPIO10 LOW. Keine Adressänderung bei aktivem Enable. Decoder verhindert mehrere statisch aktive Eingangssignale, NICHT verschweisste Kontakte oder Überlappung bei fehlerhaftem Umschaltablauf. Für höhere Sicherheit hardwareseitig erzwungene Totzeit und/oder Rückmeldung der Kontaktzustände vorsehen.
+Strom-RMS: ausreichend schnell gleichmässig abtasten, Offset bei Nullstrom kalibrieren, I_rms = sqrt(mean((V-V0)^2))/0.2. Abtastrate/Anti-Aliasing und ADC-Genauigkeit noch zu validieren. ADC 0–2.5V (kalibriert, maximale Attenuation). Spannungsmessung ideal Vtrack=Vadc/0.057; LTC1968 Eingangsbelastung und Bandbreite beachten und kalibrieren. Schutz gegen Einschaltreihenfolge, Transienten und Common-Mode-Fehler noch nicht verifiziert.
+
+OFFEN VOR FERTIGUNG
+1. J14: genaue Versorgung AC/DC, Nenn- und Maximalspannung, maximal gleichzeitig aktive Relais, Laststrom ESP32. Danach Gleichrichter/Glättung und LDO-Thermik oder Buck-Regler dimensionieren. Aktuelle 100uF + 20uF sind für hohe 50Hz-AC-Last nicht ausreichend; 16VAC gleichgerichtet überschreitet 18V LDO-Betriebsgrenze. Kondensator-Spannungsfestigkeit/DC-Bias und Wärmeabfuhr prüfen. 3.3V-Versorgung DevKit und USB nicht ungeprüft gleichzeitig anschliessen.
+2. Maximaler Gleisstrom / Gleisspannung / Quellen-Kurzschlussstrom: Leiterbahnen, Engstellen, Via-Anzahl, Kontaktbelastung (auch DC/induktiv), Sicherungen und Isolierung auslegen. 0.8mm Netzklasse ist noch unverändert. Spannungsmessung ist nicht galvanisch isoliert; Gleichtaktbereich / Leckstrom prüfen.
+3. PCB in KiCad mit F8 aus Schaltplan aktualisieren; 8 neue Bauteile platzieren; geänderte Netze vollständig neu routen, alte Kupferverbindungen entfernen, Zonen füllen (B); ERC und DRC inklusive alter ERC-Ausnahmen prüfen. Kein natives KiCad CLI in dieser Umgebung, daher keine native Validierung und keine Fertigungsfreigabe.
+4. Zuerst an strombegrenztem Netzteil und ohne Digitalzentralen testen; GPIO- und Relaislogik, Totzeit, Messung und Reset prüfen. Erst danach Zentralen verbinden.
+
+BOM: vorläufige aktualisierte Stückliste, keine endgültige Bestellfreigabe. Spannungsversorgung und Messbereich sind noch abzuklären. Acht neue Teile (R75–80, C37, U9), insgesamt 217.
