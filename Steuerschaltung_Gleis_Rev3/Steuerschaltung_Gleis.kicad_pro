@@ -576,6 +576,9 @@
     },
     "net_colors": null,
     "netclass_assignments": {
+      "/ADC_Gleisstrom": [
+        "Power"
+      ],
       "/Anschluss-Zentralen/AC": [
         "Power"
       ],
@@ -635,6 +638,30 @@
       ],
       "/Anschluss_Gleis/additional_1": [
         "Power"
+      ],
+      "/Power/3V3_REG": [
+        "Power2"
+      ],
+      "/Power/5V_REG": [
+        "Power2"
+      ],
+      "/Power/AC_A": [
+        "Power2"
+      ],
+      "/Power/AC_B": [
+        "Power2"
+      ],
+      "/Power/BB_SW1": [
+        "Power2"
+      ],
+      "/Power/BB_SW2": [
+        "Power2"
+      ],
+      "/Power/J14_IN_A": [
+        "Power2"
+      ],
+      "/Power/RAW_DC": [
+        "Power2"
       ],
       "/measurements/Gleis_pos_in_1": [
         "Gleis"
@@ -710,30 +737,6 @@
       ],
       "VCC_5V": [
         "Power"
-      ],
-      "/Power/RAW_DC": [
-        "Power2"
-      ],
-      "/Power/AC_A": [
-        "Power2"
-      ],
-      "/Power/AC_B": [
-        "Power2"
-      ],
-      "/Power/J14_IN_A": [
-        "Power2"
-      ],
-      "/Power/5V_REG": [
-        "Power2"
-      ],
-      "/Power/3V3_REG": [
-        "Power2"
-      ],
-      "/Power/BB_SW1": [
-        "Power2"
-      ],
-      "/Power/BB_SW2": [
-        "Power2"
       ]
     },
     "netclass_patterns": []
@@ -920,7 +923,7 @@
         "uuid": "ed6d8813-0425-408c-88e9-d35df569bb51"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR2-3,#PWR17-19,#PWR35-39,#PWR81,#PWR94-103,C42",
     "variants": []
   },
   "sheets": [

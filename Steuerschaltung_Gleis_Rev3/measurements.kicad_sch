@@ -1180,6 +1180,12 @@
 		(uuid "411ebc95-04af-4fc2-86eb-df0e7966ef20")
 	)
 	(junction
+		(at 168.91 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42202909-8872-4e2d-8926-92daf95ed18b")
+	)
+	(junction
 		(at 69.85 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1196,6 +1202,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54f3da28-f1c9-484b-87d8-4efe84d6400f")
+	)
+	(junction
+		(at 254 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5720ddf1-ca4b-4be8-9d4e-32d96f470d56")
 	)
 	(junction
 		(at 38.1 38.1)
@@ -1661,6 +1673,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 156.21) (xy 168.91 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "608aedc0-3d14-4c9e-a6e3-df525eb52ef1")
+	)
+	(wire
+		(pts
 			(xy 90.17 144.78) (xy 90.17 149.86)
 		)
 		(stroke
@@ -1821,6 +1843,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 53.34) (xy 254 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a131af5-ffb3-4a57-85a0-499d820e5ba0")
+	)
+	(wire
+		(pts
 			(xy 50.8 144.78) (xy 55.88 144.78)
 		)
 		(stroke
@@ -1888,6 +1920,16 @@
 			(type default)
 		)
 		(uuid "89da65e8-46eb-4157-82a3-906f35a39ecb")
+	)
+	(wire
+		(pts
+			(xy 168.91 142.24) (xy 186.69 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b9a23a0-f611-4b80-880f-40a65cc99b80")
 	)
 	(wire
 		(pts
@@ -2061,7 +2103,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 43.18) (xy 257.81 43.18)
+			(xy 251.46 43.18) (xy 254 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2171,7 +2213,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 142.24) (xy 165.1 142.24)
+			(xy 160.02 142.24) (xy 168.91 142.24)
 		)
 		(stroke
 			(width 0)
@@ -2208,6 +2250,16 @@
 			(type default)
 		)
 		(uuid "c2fa679f-399f-4294-946c-625c89c69e4d")
+	)
+	(wire
+		(pts
+			(xy 168.91 142.24) (xy 168.91 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6fd7ef6-82f3-4bb0-89be-5765b3ee165a")
 	)
 	(wire
 		(pts
@@ -2278,6 +2330,16 @@
 			(type default)
 		)
 		(uuid "cf2f7755-98f9-43f1-bdcf-aa28e06129c3")
+	)
+	(wire
+		(pts
+			(xy 254 43.18) (xy 254 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d62223b9-b02c-4733-a693-8117137592d4")
 	)
 	(wire
 		(pts
@@ -2398,6 +2460,16 @@
 			(type default)
 		)
 		(uuid "edc639b8-af0b-4ea8-bd2e-22f64380044e")
+	)
+	(wire
+		(pts
+			(xy 254 43.18) (xy 259.08 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f75a2a39-cbc9-438f-89a2-c5bf906aed45")
 	)
 	(wire
 		(pts
@@ -2926,7 +2998,7 @@
 	)
 	(hierarchical_label "Gleisstrom_gemessen"
 		(shape input)
-		(at 165.1 142.24 0)
+		(at 186.69 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2937,7 +3009,7 @@
 	)
 	(hierarchical_label "Gleisspannung_gemessen"
 		(shape input)
-		(at 257.81 43.18 0)
+		(at 259.08 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4416,6 +4488,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 168.91 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "370bafc2-340d-433f-abab-bcdde16282d2")
+		(property "Reference" "#PWR094"
+			(at 168.91 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f14ef06-e17a-4819-8fe0-a176603ec89a")
+		)
+		(instances
+			(project "Steuerschaltung_Gleis"
+				(path "/ed6d8813-0425-408c-88e9-d35df569bb51/2f2892e3-50c8-470a-83ee-0d2a3dcd2587"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 156.21 142.24 90)
 		(unit 1)
@@ -5726,6 +5876,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 168.91 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "99ec2868-1e09-4e79-a608-4044bc2241fb")
+		(property "Reference" "C43"
+			(at 172.72 148.5899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2n"
+			(at 172.72 151.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 169.8752 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 168.91 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a49aaba2-b46f-4c2a-b517-09dd8871ce8e")
+		)
+		(pin "1"
+			(uuid "ee544ae7-8b25-456b-8aa7-135028787e76")
+		)
+		(instances
+			(project "Steuerschaltung_Gleis"
+				(path "/ed6d8813-0425-408c-88e9-d35df569bb51/2f2892e3-50c8-470a-83ee-0d2a3dcd2587"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 64.77 166.37 0)
 		(unit 1)
 		(body_style 1)
@@ -6517,6 +6749,84 @@
 			(project "Steuerschaltung_Gleis"
 				(path "/ed6d8813-0425-408c-88e9-d35df569bb51/2f2892e3-50c8-470a-83ee-0d2a3dcd2587"
 					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 254 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bdeaa065-ac47-4550-80b7-f8d1c08d6acf")
+		(property "Reference" "#PWR081"
+			(at 254 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 254 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 254 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6cdebfc-a1af-42bc-b843-3796b90f72f8")
+		)
+		(instances
+			(project "Steuerschaltung_Gleis"
+				(path "/ed6d8813-0425-408c-88e9-d35df569bb51/2f2892e3-50c8-470a-83ee-0d2a3dcd2587"
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -7402,6 +7712,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 254 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df873a4f-8804-4cde-a8a2-3b7564b6cdfd")
+		(property "Reference" "C42"
+			(at 257.81 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 257.81 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 254.9652 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 254 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7aabe05c-ea89-437e-982d-6040701bdbf2")
+		)
+		(pin "1"
+			(uuid "5ec3faee-fab0-4787-a290-83b78ff580c2")
+		)
+		(instances
+			(project "Steuerschaltung_Gleis"
+				(path "/ed6d8813-0425-408c-88e9-d35df569bb51/2f2892e3-50c8-470a-83ee-0d2a3dcd2587"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 111.76 123.19 0)
 		(unit 1)
@@ -7724,183 +8116,4 @@
 			)
 		)
 	)
-
-	
-
-	
-
-(symbol
-		(lib_id "Device:C")
-		(at 252.7300 88.9000 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3c9fb1bc-f72c-4f44-a913-545c81117ea0")
-		(property "Reference" "C42"
-			(at 256.5400 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 256.5400 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 253.6952 92.7100 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.7300 88.9000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 252.7300 88.9000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4d3dba12-7257-4e63-a87b-ff33480bebca")
-		)
-		(pin "1"
-			(uuid "29c58d31-a09a-4995-ad82-bf805665cae8")
-		)
-		(instances
-			(project "Steuerschaltung_Gleis"
-				(path "/ed6d8813-0425-408c-88e9-d35df569bb51/2f2892e3-50c8-470a-83ee-0d2a3dcd2587"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts (xy 252.7300 85.0900) (xy 260.3500 85.0900)) (stroke (width 0) (type default)) (uuid "b04a5eee-537d-4c95-bbba-dc71ce55ba67"))
-(label "Gleisspannung_gemessen"  (at 260.3500 85.0900 0) (effects (font (size 1.27 1.27))  (justify left bottom)) (uuid "c8261d1e-08eb-47a0-a9e3-907332909a42"))
-(wire (pts (xy 252.7300 92.7100) (xy 260.3500 92.7100)) (stroke (width 0) (type default)) (uuid "3d1692a9-e650-455e-9592-90b794bb3579"))
-(global_label "GND" (shape input) (at 260.3500 92.7100 0) (effects (font (size 1.27 1.27))  (justify left)) (uuid "1872efdf-a679-4ce2-8c4e-8c68d89c00ce"))
-(symbol
-		(lib_id "Device:C")
-		(at 218.4400 149.8600 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99ec2868-1e09-4e79-a608-4044bc2241fb")
-		(property "Reference" "C43"
-			(at 222.2500 148.5899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2n"
-			(at 222.2500 151.1299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 219.4052 153.6700 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.4400 149.8600 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 218.4400 149.8600 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a49aaba2-b46f-4c2a-b517-09dd8871ce8e")
-		)
-		(pin "1"
-			(uuid "ee544ae7-8b25-456b-8aa7-135028787e76")
-		)
-		(instances
-			(project "Steuerschaltung_Gleis"
-				(path "/ed6d8813-0425-408c-88e9-d35df569bb51/2f2892e3-50c8-470a-83ee-0d2a3dcd2587"
-					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts (xy 218.4400 146.0500) (xy 226.0600 146.0500)) (stroke (width 0) (type default)) (uuid "36252dca-5478-47b2-ba53-c2873faf8717"))
-(label "Gleisstrom_gemessen"  (at 226.0600 146.0500 0) (effects (font (size 1.27 1.27))  (justify left bottom)) (uuid "095054e4-ac0e-48d2-8683-87134d134c72"))
-(wire (pts (xy 218.4400 153.6700) (xy 226.0600 153.6700)) (stroke (width 0) (type default)) (uuid "0927bc13-70d6-466f-a3e9-537e52fef118"))
-(global_label "GND" (shape input) (at 226.0600 153.6700 0) (effects (font (size 1.27 1.27))  (justify left)) (uuid "abb50116-d96b-4566-9412-164667b91434"))
-(label "Gleisstrom_gemessen"  (at 165.1000 142.2400 180) (effects (font (size 1.27 1.27))  (justify right bottom)) (uuid "5cf56b24-7f99-4fa8-b320-2b3b1342ebb5"))
-(label "Gleisspannung_gemessen"  (at 257.8100 43.1800 180) (effects (font (size 1.27 1.27))  (justify right bottom)) (uuid "b9e63613-adec-4400-961b-ad27d028aba4"))
 )
